@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> 此插件已迁至 [Criogaid/pi-extensions 的 pi-file-links 目录](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-file-links)。后续更新、使用说明和问题反馈请前往新仓库。
+>
+> Development has moved to [pi-file-links in Criogaid/pi-extensions](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-file-links). Please use the new repository for updates, installation instructions and issues.
+
 # pi-file-links
 
 在 Pi 的交互界面中按住 Ctrl，用鼠标左键点击助手给出的文件链接，即可用系统关联的应用打开文件。需要终端支持 OSC 8 和本地 `file://` 链接，例如 Windows Terminal。
